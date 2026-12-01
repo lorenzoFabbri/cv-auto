@@ -9,7 +9,7 @@ cnio_details <- paste(
   "de cáncer con registros de atención primaria y estudios de casos y",
   "controles (cáncer de páncreas y de vejiga): protocolos, planes de",
   "análisis estadístico, solicitudes de acceso a datos y flujos de análisis",
-  "en R (Grupo de Epidemiología Genética y Molecular)."
+  "en R."
 )
 
 emp_details <- list(

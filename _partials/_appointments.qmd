@@ -3,7 +3,6 @@
 ```{r}
 # One job in the same group, under a CNIO contract and then a CIBERONC one.
 cnio_details <- paste(
-  "Genetic and Molecular Epidemiology Group.",
   "Causal pharmacoepidemiology: target-trial emulation of medicines",
   "and cancer risk on primary-care records and the group's case-control",
   "studies of pancreatic and bladder cancer.",

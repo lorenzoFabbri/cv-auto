@@ -8,8 +8,7 @@ cnio_details <- paste(
   "Designing target-trial emulations of medicines and cancer risk on",
   "primary-care records and case-control studies (pancreatic and bladder",
   "cancer): protocols, statistical analysis plans, data-access",
-  "applications and R analysis pipelines (Genetic and Molecular",
-  "Epidemiology Group)."
+  "applications and R analysis pipelines."
 )
 
 emp_details <- list(
