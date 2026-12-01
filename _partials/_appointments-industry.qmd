@@ -3,15 +3,20 @@
 ```{r}
 # Industry-flavoured detail lines: emphasise tools, techniques, and delivered
 # artefacts rather than the academic framing used in _appointments.qmd.
+# One job in the same group, under a CNIO contract and then a CIBERONC one.
+cnio_details <- paste(
+  "Designing target-trial emulations of medicines and cancer risk on",
+  "primary-care records and case-control studies (pancreatic and bladder",
+  "cancer): protocols, statistical analysis plans, data-access",
+  "applications and R analysis pipelines (Genetic and Molecular",
+  "Epidemiology Group)."
+)
+
 emp_details <- list(
+  # CIBERONC at CNIO — Postdoctoral Researcher (Juan de la Cierva)
+  "41015580" = cnio_details,
   # CNIO — Postdoctoral Researcher
-  "36898188" = paste(
-    "Designing target-trial emulations of medicines and cancer risk on",
-    "primary-care records and case-control studies (pancreatic and bladder",
-    "cancer): protocols, statistical analysis plans, data-access",
-    "applications and R analysis pipelines (Genetic and Molecular",
-    "Epidemiology Group)."
-  ),
+  "36898188" = cnio_details,
   # ISGlobal — Postdoctoral Researcher (Rakislova Lab)
   "31778472" = paste(
     "Built reproducible whole-exome sequencing pipelines (Bash, R, SLURM)",

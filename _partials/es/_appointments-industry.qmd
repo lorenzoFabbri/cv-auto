@@ -3,15 +3,20 @@
 ```{r}
 # Detalles orientados a industria: herramientas, técnicas y resultados
 # entregados.
+# Un mismo puesto en el mismo grupo, con contrato del CNIO y después del CIBERONC.
+cnio_details <- paste(
+  "Diseño de emulaciones de ensayos clínicos sobre medicamentos y riesgo",
+  "de cáncer con registros de atención primaria y estudios de casos y",
+  "controles (cáncer de páncreas y de vejiga): protocolos, planes de",
+  "análisis estadístico, solicitudes de acceso a datos y flujos de análisis",
+  "en R (Grupo de Epidemiología Genética y Molecular)."
+)
+
 emp_details <- list(
+  # CIBERONC en el CNIO — Investigador Postdoctoral (Juan de la Cierva)
+  "41015580" = cnio_details,
   # CNIO — Investigador Postdoctoral
-  "36898188" = paste(
-    "Diseño de emulaciones de ensayos clínicos sobre medicamentos y riesgo",
-    "de cáncer con registros de atención primaria y estudios de casos y",
-    "controles (cáncer de páncreas y de vejiga): protocolos, planes de",
-    "análisis estadístico, solicitudes de acceso a datos y flujos de análisis",
-    "en R (Grupo de Epidemiología Genética y Molecular)."
-  ),
+  "36898188" = cnio_details,
   # ISGlobal — Investigador Postdoctoral (Rakislova Lab)
   "31778472" = paste(
     "Flujos reproducibles de secuenciación del exoma en cáncer (Bash, R,",

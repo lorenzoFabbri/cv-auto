@@ -1,15 +1,20 @@
 ## Academic Appointments
 
 ```{r}
+# One job in the same group, under a CNIO contract and then a CIBERONC one.
+cnio_details <- paste(
+  "Genetic and Molecular Epidemiology Group.",
+  "Causal pharmacoepidemiology: target-trial emulation of medicines",
+  "and cancer risk on primary-care records and the group's case-control",
+  "studies of pancreatic and bladder cancer.",
+  "Supervisor: Dr. Núria Malats."
+)
+
 emp_details <- list(
+  # CIBERONC at CNIO — Postdoctoral Researcher (Juan de la Cierva)
+  "41015580" = cnio_details,
   # CNIO — Postdoctoral Researcher
-  "36898188" = paste(
-    "Genetic and Molecular Epidemiology Group.",
-    "Causal pharmacoepidemiology: target-trial emulation of medicines",
-    "and cancer risk on primary-care records and the group's case-control",
-    "studies of pancreatic and bladder cancer.",
-    "Supervisor: Dr. Núria Malats."
-  ),
+  "36898188" = cnio_details,
   # ISGlobal — Postdoctoral Researcher (Rakislova Lab)
   "31778472" = paste(
     "Cancer genomics of vulvar and penile squamous cell carcinoma",
